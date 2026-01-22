@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Build output
+mcp-server/dist/
+
+# User data (regenerated per user)
+state.json
+sessions/
+
+# Synced references (regenerated via sync script)
+references/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
